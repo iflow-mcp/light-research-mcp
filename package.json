@@ -1,5 +1,5 @@
 {
-  "name": "light-research-mcp",
+  "name": "@iflow-mcp/light-research-mcp",
   "version": "1.0.0",
   "description": "A lightweight MCP server for LLM orchestration with DuckDuckGo search and content extraction",
   "main": "dist/index.js",
